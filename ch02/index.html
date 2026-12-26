@@ -16,7 +16,7 @@
 <script>
 'use strict';
 const CHAPTER = { number: 2, title: 'Core Rules of the Game', minutes: 7, next: '../ch03/', language: window.__LC_LANG || 'ar' };
-const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const { board, highlight, markX, arrow: cArrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
 const BEATS = [
   ['intro', 'Core Rules', (m, D) => {
       const g = G(scene, { o: 0, y: 24 });
@@ -29,9 +29,9 @@ const BEATS = [
   ['notation', 'Algebraic Notation', (m, D) => {
       const p = panel(0);
       const b = board(p, { x: 85, y: 155, size: 570, fen: START_FEN, t0: 0.1 });
-      arrow(b, 'e2', 'e4', PAL.arrowGreen, 0.8); movePiece(b, 'e2', 'e4', 1.2, 0.6);
-      arrow(b, 'e7', 'e5', PAL.arrowBlue, 2.0); movePiece(b, 'e7', 'e5', 2.4, 0.6);
-      arrow(b, 'g1', 'f3', PAL.arrowGreen, 3.2); movePiece(b, 'g1', 'f3', 3.6, 0.6);
+      cArrow(b, 'e2', 'e4', PAL.arrowGreen, 0.8); movePiece(b, 'e2', 'e4', 1.2, 0.6);
+      cArrow(b, 'e7', 'e5', PAL.arrowBlue, 2.0); movePiece(b, 'e7', 'e5', 2.4, 0.6);
+      cArrow(b, 'g1', 'f3', PAL.arrowGreen, 3.2); movePiece(b, 'g1', 'f3', 3.6, 0.6);
       sideCard(p, 'Reading & Recording Moves', [
         { text: '• K = ملك | Q = وزير | R = قلعة', t0: 0.4, weight: 700 },
         { text: '• B = فيل | N = حصان | البيدق بلا حرف', t0: 1.0, weight: 700 },
