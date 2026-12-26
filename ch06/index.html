@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6. وسط الجولة</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/chess.js"></script>
+<script src="../lib/i18n.js"></script>
+<script>window.__LC_LANG = LC_I18N.loadTimingsScript();</script>
+<script>
+'use strict';
+const CHAPTER = { number: 6, title: 'The Middlegame', minutes: 8, next: '../ch07/', language: window.__LC_LANG || 'ar' };
+const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const BEATS = [
+  ['intro', 'The Middlegame', (m, D) => {
+      const g = G(scene, { o: 0, y: 24 });
+      T(g, 'Chapter 6 · الفصل السادس', { x: 800, y: 295, size: 30, fill: COL.dim, anchor: 'middle', weight: 600 });
+      T(g, 'وسط الجولة (Middlegame)', { x: 800, y: 400, size: 70, weight: 700, anchor: 'middle' });
+      T(g, 'Pawn Structure · Planning · Position Evaluation', { x: 800, y: 495, size: 30, fill: PAL.arrowBlue, anchor: 'middle', weight: 600 });
+      tw(g, { o: 1, y: 0 }, 0.2, 0.9, out);
+    
+  }],
+  ['plan', 'Evaluating a Position', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: 'r2q1rk1/pp2bppp/2n1pn2/3p4/3P4/2NBPN2/PP3PPP/R2Q1RK1', t0: 0.1 });
+      sideCard(p, 'تقييم الوضعية وبناء الخطة', [
+        { text: '1. أمان الملكين بعد التبييت', t0: 0.4, weight: 700 },
+        { text: '2. التوازن المادي وتنسيق القطع', t0: 1.0 },
+        { text: '3. بنية البيادق (معزولة، مزدوجة، متصلة)', t0: 1.6, color: PAL.arrowGreen, weight: 700 },
+        { text: '4. نقاط الضعف والخطوط المفتوحة', t0: 2.3, color: PAL.arrowRed },
+      ], { t0: 0.3 });
+    
+  }],
+  ['test', 'Chapter 6 Quiz', () => { panel(0); }, { ask: done => quiz(SCREEN, [
+    { id: 'c6-q1', prompt: ['Which factor is central to evaluating a middlegame position?'], build: choice([['Only pawn count'],['King safety, piece activity, and pawn structure'],['Alphabetical order of moves']], 1, 'Yes! Good evaluation balances king safety, material, activity, and pawn structure.') },
+  ], done, 'Chapter 6 Quiz') }],
+  ['finish', 'Finished', () => { panel(0); }, { ask: finishCard }],
+].map(([id, title, run, extra]) => ({ id, title, run, ...extra }));
+boot();
+</script>
+</body>
+</html>

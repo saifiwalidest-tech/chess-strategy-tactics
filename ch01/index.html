@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. الشطرنج عبر القرون والأجيال</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/chess.js"></script>
+<script src="../lib/i18n.js"></script>
+<script>window.__LC_LANG = LC_I18N.loadTimingsScript();</script>
+<script>
+'use strict';
+const CHAPTER = { number: 1, title: 'Chess Through the Ages', minutes: 6, next: '../ch02/', language: window.__LC_LANG || 'ar' };
+const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const BEATS = [
+  ['intro', 'History of Chess', (m, D) => {
+      const g = G(scene, { o: 0, y: 24 });
+      T(g, 'Chapter 1 · الفصل الأول', { x: 800, y: 295, size: 30, fill: COL.dim, anchor: 'middle', weight: 600 });
+      T(g, 'الشطرنج عبر القرون والأجيال', { x: 800, y: 400, size: 70, weight: 700, anchor: 'middle' });
+      T(g, 'India → Persia → Arab World → Europe', { x: 800, y: 495, size: 34, fill: PAL.arrowBlue, anchor: 'middle', weight: 600 });
+      tw(g, { o: 1, y: 0 }, 0.2, 0.9, out);
+    
+  }],
+  ['eras', 'Four Historical Eras', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: START_FEN, t0: 0.1 });
+      sideCard(p, 'Three Golden Ages', [
+        { text: '1. الهند وفارس (Chaturanga / Chatrang ~570م)', t0: 0.4, weight: 700 },
+        { text: '2. العصر العربي: أقدم تحليل وكتب (العدلي 840م)', t0: 1.2, color: PAL.arrowGreen, weight: 700 },
+        { text: '3. التسميات العربية: الشاه، الفرزان، الفيل، البيدق', t0: 2.0 },
+        { text: '4. انتقال اللعبة عبر الأندلس وفرنسا إلى أوروبا', t0: 2.8, color: PAL.arrowBlue },
+        { text: '5. أبطال العالم من شتاينتز (1886) إلى العصر الحديث', t0: 3.5 },
+      ], { t0: 0.3 });
+    
+  }],
+  ['test', 'Chapter 1 Quiz', () => { panel(0); }, { ask: done => quiz(SCREEN, [
+    { id: 'c1-q1', prompt: ['Where did modern algebraic notation pioneer in Arabic literature?'], build: choice([['Dr. Nizar Dandash & Philip Stamma (Syria)'],['Only European players'],['Ancient Rome']], 0, 'Correct! Philip Stamma (Aleppo, 1737) invented algebraic notation, and Dr. Dandash popularized it in Arabic.') },
+    { id: 'c1-q2', prompt: ['Who wrote one of the earliest systematic Arabic chess books around 840 CE?'], build: choice([['Al-Adli'],['Philidor'],['Steinitz']], 0, 'Yes! Al-Adli authored one of the first organized analytical books on chess.') },
+  ], done, 'Chapter 1 Quiz') }],
+  ['finish', 'Finished', () => { panel(0); }, { ask: finishCard }],
+].map(([id, title, run, extra]) => ({ id, title, run, ...extra }));
+boot();
+</script>
+</body>
+</html>

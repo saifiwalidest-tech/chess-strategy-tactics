@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7. الافتتاحيات</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/chess.js"></script>
+<script src="../lib/i18n.js"></script>
+<script>window.__LC_LANG = LC_I18N.loadTimingsScript();</script>
+<script>
+'use strict';
+const CHAPTER = { number: 7, title: 'Openings', minutes: 10, next: '../ch08/', language: window.__LC_LANG || 'ar' };
+const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const BEATS = [
+  ['intro', 'Openings', (m, D) => {
+      const g = G(scene, { o: 0, y: 24 });
+      T(g, 'Chapter 7 · الفصل السابع', { x: 800, y: 295, size: 30, fill: COL.dim, anchor: 'middle', weight: 600 });
+      T(g, 'الافتتاحيات (Openings)', { x: 800, y: 400, size: 70, weight: 700, anchor: 'middle' });
+      T(g, 'Open · Semi-Open · Closed Systems', { x: 800, y: 495, size: 32, fill: PAL.arrowGold, anchor: 'middle', weight: 600 });
+      tw(g, { o: 1, y: 0 }, 0.2, 0.9, out);
+    
+  }],
+  ['families', 'Three Opening Families', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: 'r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R', t0: 0.1 });
+      arrow(b, 'f1', 'b5', PAL.arrowGold, 0.8);
+      sideCard(p, 'عائلات الافتتاحيات الثلاث', [
+        { text: '• المفتوحة (1. e4 e5): الإسباني، الإيطالي، الإسكتلندي', t0: 0.4, color: PAL.arrowGold, weight: 700 },
+        { text: '• نصف المفتوحة: الصقلي (c5)، الفرنسي (e6)، كاروكان (c6)', t0: 1.3, color: PAL.arrowGreen, weight: 700 },
+        { text: '• المغلقة (1. d4 d5): غامبيت الوزير، الهندي، الهولندي', t0: 2.2, color: PAL.arrowBlue, weight: 700 },
+        { text: '• المعروض أمامك: الافتتاح الإسباني (Ruy Lopez)', t0: 3.1 },
+      ], { t0: 0.3 });
+    
+  }],
+  ['test', 'Chapter 7 Quiz', () => { panel(0); }, { ask: done => quiz(SCREEN, [
+    { id: 'c7-q1', prompt: ['Which reply to 1. e4 defines the Sicilian Defense?'], build: choice([['1… e5'],['1… c5'],['1… d5']], 1, 'Correct! 1. e4 c5 is the Sicilian Defense, one of the most popular semi-open systems.') },
+  ], done, 'Chapter 7 Quiz') }],
+  ['finish', 'Finished', () => { panel(0); }, { ask: finishCard }],
+].map(([id, title, run, extra]) => ({ id, title, run, ...extra }));
+boot();
+</script>
+</body>
+</html>

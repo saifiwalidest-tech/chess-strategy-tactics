@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشطرنج: الاستراتيجية والتكتيك — د. نزار دندش</title>
+<meta name="description" content="كتاب ويب تفاعلي ناطق باللغات العربية والفرنسية والإنجليزية، مبني على كتاب الشطرنج: الاستراتيجية والتكتيك للدكتور نزار دندش (1996).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23356f4d'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='44' fill='%23fffdf8'%3E♚%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="lib/units.css">
+<link rel="stylesheet" href="lib/contents.css">
+<script src="lib/i18n.js"></script>
+<script src="lib/units.js"></script>
+<script src="lib/contents.js"></script>
+<script src="unit-art.js"></script>
+<link rel="expect" href="#ch01" blocking="render">
+<style>
+:root {
+  --page: #ebe4d5; --board: #fbfaf4; --panel: #fffdf8; --edge: #d8ccb4;
+  --chalk: #23201b; --dim: #665e50; --faint: #a39a87; --task: #b8842b;
+  --quiz: #356f4d; --good: #2f7d47; --top-bg: rgba(251,250,244,.92);
+  --top-line: #dcd2bc; --lift: rgba(70,54,28,.16); color-scheme: light;
+}
+body::before {
+  background: radial-gradient(circle at 20% 10%, rgba(184,154,100,.12), transparent 55%),
+              radial-gradient(circle at 80% 90%, rgba(114,146,105,.10), transparent 50%);
+}
+.credit-note {
+  max-width: 780px; margin: 28px auto 8px; padding: 14px 18px;
+  border: 1px solid var(--edge); border-radius: 12px; background: var(--panel);
+  color: var(--dim); font-size: 14px; line-height: 1.55; text-align: center;
+}
+.credit-note a { color: var(--quiz); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<script>
+const LANG = LC_I18N.getLang();
+LC_I18N.applyDocDir(LANG);
+const COPY = {
+  ar: {
+    title: 'الشطرنج: الاستراتيجية والتكتيك',
+    kicker: 'للأذكياء فقط! · د. نزار دندش (1996)',
+    lede: 'كتاب ويب تفاعلي ناطق بالعربية والفرنسية والإنجليزية، يغطي فصول الكتاب الثمانية من التاريخ والقواعد إلى الاستراتيجية والتكتيك والنهايات ووسط الجولة والافتتاحيات والمسائل.',
+    open: 'افتح الكتاب',
+    back: 'الاستراتيجية والتكتيك',
+    units: [
+      ['التاريخ والقواعد', [['الشطرنج عبر القرون والأجيال', 6], ['القواعد الرئيسية للعبة', 7]]],
+      ['الأسس والتكتيك', [['كيف تتعلم اللعبة وتجيدها', 8], ['الاستراتيجية والتكتيك', 10]]],
+      ['المراحل الثلاث والمسائل', [['النهايات', 9], ['وسط الجولة', 8], ['الافتتاحيات', 10], ['المسائل في الشطرنج', 8]]],
+    ],
+    credit: '<strong>المصدر:</strong> كتاب <em>الشطرنج: الاستراتيجية والتكتيك</em> — د. نزار دندش (الطبعة الأولى، 1996). للاستخدام التعليمي غير التجاري فقط.',
+  },
+  fr: {
+    title: 'Échecs : Stratégie & Tactique',
+    kicker: 'Dr Nizar Dandash (1996) · 8 chapitres interactifs',
+    lede: 'Livre web interactif narré en arabe, français et anglais : histoire des échecs, règles, principes, stratégie, tactique, finales, milieu de jeu, ouvertures et problèmes.',
+    open: 'Ouvrir le livre',
+    back: 'Stratégie & Tactique',
+    units: [
+      ['Histoire & Règles', [['Les échecs à travers les âges', 6], ['Les règles principales', 7]]],
+      ['Principes & Tactique', [['Apprendre à bien jouer', 8], ['Stratégie et tactique', 10]]],
+      ['Phases & Problèmes', [['Les finales', 9], ['Le milieu de jeu', 8], ['Les ouvertures', 10], ['Problèmes d’échecs', 8]]],
+    ],
+    credit: '<strong>Source :</strong> <em>Chess: Strategy and Tactics</em> — Dr Nizar Dandash (1996). Usage éducatif non commercial uniquement.',
+  },
+  en: {
+    title: 'Chess: Strategy & Tactics',
+    kicker: 'Dr. Nizar Dandash (1996) · 8 Interactive Chapters',
+    lede: 'An interactive narrated web book in Arabic, French, and English covering history, rules, piece values, strategy, tactics, endgames, middlegame, openings, and puzzles.',
+    open: 'Open the book',
+    back: 'Strategy & Tactics',
+    units: [
+      ['History & Rules', [['Chess Through the Ages', 6], ['Core Rules of the Game', 7]]],
+      ['Fundamentals & Tactics', [['Learning to Play Well', 8], ['Strategy and Tactics', 10]]],
+      ['Phases & Puzzles', [['Endgames', 9], ['The Middlegame', 8], ['Openings', 10], ['Chess Puzzles', 8]]],
+    ],
+    credit: '<strong>Source:</strong> <em>Chess: Strategy and Tactics</em> — Dr. Nizar Dandash (1st ed., 1996). For non-commercial educational use only.',
+  },
+}[LANG];
+document.title = COPY.title;
+</script>
+<section id="cover">
+  <div class="chalk" aria-hidden="true">
+    <span style="left:6%;top:13%;--d:1.6">d4 · e4 · d5 · e5</span>
+    <span style="right:7%;top:16%;--d:1.9">1. e4 e5 2. Nf3</span>
+    <span style="left:5%;bottom:18%;--d:2.2">Pin &amp; Open File</span>
+    <span style="right:6%;bottom:14%;--d:2.5">1. Re8#</span>
+  </div>
+  <svg class="mascot draw" id="guide" width="210" height="147" aria-hidden="true"></svg>
+  <h1 id="bkTitle"></h1>
+  <p class="kicker" id="bkKicker"></p>
+  <p class="lede" id="bkLede"></p>
+  <div class="acts">
+    <a class="btn go" href="#contents" id="bkOpen">Open<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5 11.5 8 6 13.5 4.6 12.1 8.7 8 4.6 3.9z"/></svg></a>
+    <a class="btn quiet" id="resume" hidden></a>
+  </div>
+  <p class="meta" id="meta"></p>
+</section>
+<main id="contents">
+  <header class="top">
+    <a class="home" href="#book" aria-label="Back to cover"><svg class="mascot" id="guideSmall" width="52" height="36" aria-hidden="true"></svg><strong id="bkBack"></strong></a>
+    <span class="prog" id="prog"></span>
+  </header>
+  <div id="units"></div>
+  <div class="credit-note" id="bkCredit"></div>
+</main>
+<script>
+document.getElementById('bkTitle').textContent = COPY.title;
+document.getElementById('bkKicker').textContent = COPY.kicker;
+document.getElementById('bkLede').textContent = COPY.lede;
+document.getElementById('bkOpen').childNodes[0].textContent = COPY.open + ' ';
+document.getElementById('bkBack').textContent = COPY.back;
+document.getElementById('bkCredit').innerHTML = COPY.credit + ' · <a href="https://github.com/DozenTwelve/Papermorph" target="_blank" rel="noopener">Papermorph</a>';
+Contents.book({ start: { unit: 1, chapter: 1 }, units: COPY.units, hues: ['#b8842b', '#4e7c59', '#5a789c'] });
+</script>
+</body>
+</html>

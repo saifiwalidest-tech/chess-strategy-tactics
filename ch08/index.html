@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8. المسائل في الشطرنج</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/chess.js"></script>
+<script src="../lib/i18n.js"></script>
+<script>window.__LC_LANG = LC_I18N.loadTimingsScript();</script>
+<script>
+'use strict';
+const CHAPTER = { number: 8, title: 'Chess Puzzles', minutes: 8, language: window.__LC_LANG || 'ar' };
+const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const BEATS = [
+  ['intro', 'Chess Puzzles', (m, D) => {
+      const g = G(scene, { o: 0, y: 24 });
+      T(g, 'Chapter 8 · الفصل الثامن', { x: 800, y: 295, size: 30, fill: COL.dim, anchor: 'middle', weight: 600 });
+      T(g, 'المسائل في الشطرنج', { x: 800, y: 400, size: 70, weight: 700, anchor: 'middle' });
+      T(g, 'Tactical Calculation & Mate Studies', { x: 800, y: 495, size: 32, fill: PAL.arrowRed, anchor: 'middle', weight: 600 });
+      tw(g, { o: 1, y: 0 }, 0.2, 0.9, out);
+    
+  }],
+  ['puzzle', 'Sample Tactical Mate', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: '6k1/5ppp/8/8/8/8/6Q1/4R1K1', t0: 0.1 });
+      arrow(b, 'e1', 'e8', PAL.arrowRed, 1.0);
+      movePiece(b, 'e1', 'e8', 1.6, 0.7);
+      highlight(b, 'g8', PAL.hiRed, 2.4, 0.6);
+      notationBadge(p, '1. Re8#!', 720, 560, 2.2, PAL.arrowRed);
+      sideCard(p, 'من مسائل الكتاب', [
+        { text: '• فكّر أولاً في الكشات والأسر والتهديدات', t0: 0.4, weight: 700 },
+        { text: '• استغل ضعف الصف الثامن عند الخصم', t0: 1.2, color: PAL.arrowRed, weight: 700 },
+        { text: '• الحل السريع: 1. Re8# كش مات!', t0: 2.2, color: PAL.arrowGreen, weight: 700 },
+      ], { t0: 0.3 });
+    
+  }],
+  ['test', 'Chapter 8 Quiz', () => { panel(0); }, { ask: done => quiz(SCREEN, [
+    { id: 'c8-q1', prompt: ['In tactical calculation, what candidate moves should you check first?'], build: choice([['Forcing moves: checks, captures, and threats'],['Random pawn pushes'],['Moving the king backward']], 0, 'Bravo! Always check forcing moves first: checks, captures, and threats.') },
+  ], done, 'Chapter 8 Quiz') }],
+  ['finish', 'Finished', () => { panel(0); }, { ask: finishCard }],
+].map(([id, title, run, extra]) => ({ id, title, run, ...extra }));
+boot();
+</script>
+</body>
+</html>

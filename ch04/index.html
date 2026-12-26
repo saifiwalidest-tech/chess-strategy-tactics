@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. الاستراتيجية والتكتيك</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/chess.js"></script>
+<script src="../lib/i18n.js"></script>
+<script>window.__LC_LANG = LC_I18N.loadTimingsScript();</script>
+<script>
+'use strict';
+const CHAPTER = { number: 4, title: 'Strategy and Tactics', minutes: 10, next: '../ch05/', language: window.__LC_LANG || 'ar' };
+const { board, highlight, markX, arrow, file, movePiece, sideCard, notationBadge, PAL, START_FEN } = CHESS;
+const BEATS = [
+  ['intro', 'Strategy & Tactics', (m, D) => {
+      const g = G(scene, { o: 0, y: 24 });
+      T(g, 'Chapter 4 · الفصل الرابع', { x: 800, y: 295, size: 30, fill: COL.dim, anchor: 'middle', weight: 600 });
+      T(g, 'الاستراتيجية والتكتيك', { x: 800, y: 400, size: 70, weight: 700, anchor: 'middle' });
+      T(g, 'Center · Open Files · 7th Rank · Pins · Discovered Check', { x: 800, y: 495, size: 28, fill: PAL.arrowRed, anchor: 'middle', weight: 600 });
+      tw(g, { o: 1, y: 0 }, 0.2, 0.9, out);
+    
+  }],
+  ['center', 'Controlling the Center', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: 'r1bqkb1r/pppp1ppp/2n2n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQKB1R', t0: 0.1 });
+      ['d4','e4','d5','e5'].forEach((sq, i) => highlight(b, sq, PAL.hiGold, 0.6 + i * 0.15, 0.58));
+      sideCard(p, 'السيطرة على الوسط', [
+        { text: '• المربعات الذهبية: d4, e4, d5, e5', t0: 0.4, color: PAL.arrowGold, weight: 700 },
+        { text: '• القطعة في الوسط تسيطر على مساحة أكبر', t0: 1.0 },
+        { text: '• سرعة التعبئة والانتشار شرط للهجوم', t0: 1.7, weight: 700 },
+        { text: '• لا تحرّك نفس القطعة مرتين بلا سبب', t0: 2.4, color: PAL.arrowRed },
+      ], { t0: 0.3 });
+    
+  }],
+  ['tactics', 'Pin & Open Files', (m, D) => {
+      const p = panel(0);
+      const b = board(p, { x: 85, y: 155, size: 570, fen: '4k3/4r3/8/8/8/8/4R3/4K3', t0: 0.1 });
+      file(b, 'e', PAL.hiBlue, 0.6);
+      arrow(b, 'e2', 'e7', PAL.arrowRed, 1.4);
+      highlight(b, 'e7', PAL.hiRed, 1.8, 0.55);
+      highlight(b, 'e8', PAL.hiGold, 2.2, 0.55);
+      sideCard(p, 'الارتباط والخطوط المفتوحة', [
+        { text: '• الخط المفتوح: عمود خالٍ من بيادقك للرخ', t0: 0.4, color: PAL.arrowBlue, weight: 700 },
+        { text: '• الارتباط (Pin): تجميد قطعة أمام الملك', t0: 1.3, color: PAL.arrowRed, weight: 700 },
+        { text: '• الكش المفتوح: تحريك قطعة لفتح هجوم خفي', t0: 2.1, color: PAL.arrowGreen, weight: 700 },
+        { text: '• احتلال الصف السابع يشلّ خصمك!', t0: 2.9 },
+      ], { t0: 0.3 });
+    
+  }],
+  ['test', 'Chapter 4 Quiz', () => { panel(0); }, { ask: done => quiz(SCREEN, [
+    { id: 'c4-q1', prompt: ['What defines an open file for a rook?'], build: choice([['A file with no friendly pawns (or no pawns at all)'],['A diagonal'],['The first rank']], 0, 'Correct! Rooks thrive on open and half-open files leading to the 7th/8th ranks.') },
+    { id: 'c4-q2', prompt: ['What are the four central squares?'], build: choice([['a1, a8, h1, h8'],['d4, e4, d5, e5'],['c3, f3, c6, f6']], 1, 'Yes! d4, e4, d5, and e5 form the golden center.') },
+  ], done, 'Chapter 4 Quiz') }],
+  ['finish', 'Finished', () => { panel(0); }, { ask: finishCard }],
+].map(([id, title, run, extra]) => ({ id, title, run, ...extra }));
+boot();
+</script>
+</body>
+</html>
