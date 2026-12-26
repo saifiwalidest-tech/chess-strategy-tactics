@@ -1,35 +1,35 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.0,
+        0.15,
+        4.7,
         "Chapter Four: The heart of the book — Strategy and Tactics."
       ]
     ],
     "silent": true
   },
   "center": {
-    "dur": 8.0,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        7.8,
+        0.15,
+        4.7,
         "Controlling the four golden central squares — d4, e4, d5, and e5 — gives your pieces maximum reach and mobility."
       ]
     ],
     "silent": true
   },
   "tactics": {
-    "dur": 8.1,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        7.9,
+        0.15,
+        4.7,
         "Rooks thrive on open files invading the seventh rank. Pins and discovered checks are devastating tactical weapons."
       ]
     ],

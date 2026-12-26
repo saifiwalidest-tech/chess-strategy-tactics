@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.0,
+        0.15,
+        4.7,
         "Chapitre huit : les problèmes tactiques et le calcul."
       ]
     ],
     "silent": true
   },
   "puzzle": {
-    "dur": 8.9,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        8.7,
+        0.15,
+        4.7,
         "Pour résoudre un problème, examinez d’abord les coups forcés : échecs, prises et menaces. Ici, la tour joue e8 échec et mat !"
       ]
     ],

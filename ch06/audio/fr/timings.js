@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.4,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.2,
+        0.15,
+        4.7,
         "Chapitre six : le milieu de jeu et l’évaluation des positions."
       ]
     ],
     "silent": true
   },
   "plan": {
-    "dur": 9.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        9.0,
+        0.15,
+        4.7,
         "Pour évaluer une position, analysez quatre facteurs : la sécurité des rois, le matériel, la structure de pions et les faiblesses."
       ]
     ],

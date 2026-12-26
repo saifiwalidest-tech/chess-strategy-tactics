@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.0,
+        0.15,
+        4.7,
         "Chapitre cinq : les finales et la course à la promotion."
       ]
     ],
     "silent": true
   },
   "square": {
-    "dur": 9.1,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        8.9,
+        0.15,
+        4.7,
         "La règle du carré est immédiate : si le roi adverse entre dans le carré du pion passé, il le rattrape ; sinon le pion fait dame."
       ]
     ],

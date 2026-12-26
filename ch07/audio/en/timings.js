@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.0,
+        0.15,
+        4.7,
         "Chapter Seven: The major opening families."
       ]
     ],
     "silent": true
   },
   "families": {
-    "dur": 10.1,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        9.9,
+        0.15,
+        4.7,
         "Openings fall into three families: open games like the Ruy Lopez, semi-open like the Sicilian and French, and closed like the Queen’s Gambit."
       ]
     ],

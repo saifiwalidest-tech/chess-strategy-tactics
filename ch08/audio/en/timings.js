@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.2,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.0,
+        0.15,
+        4.7,
         "Chapter Eight: Tactical chess puzzles and calculation."
       ]
     ],
     "silent": true
   },
   "puzzle": {
-    "dur": 8.7,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        8.5,
+        0.15,
+        4.7,
         "When solving any puzzle, inspect forcing moves first: checks, captures, and threats. Here Rook to e8 is instant checkmate!"
       ]
     ],

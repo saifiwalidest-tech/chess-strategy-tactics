@@ -1,23 +1,23 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 4.7,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        4.5,
+        0.15,
+        4.7,
         "Chapter Two: Core Rules of the Game and modern algebraic notation."
       ]
     ],
     "silent": true
   },
   "notation": {
-    "dur": 8.6,
+    "dur": 5.0,
     "marks": {},
     "cues": [
       [
-        0.2,
-        8.4,
+        0.15,
+        4.7,
         "In algebraic notation, x marks capture, plus marks check, and hash marks checkmate — a system pioneered by Philip Stamma."
       ]
     ],
