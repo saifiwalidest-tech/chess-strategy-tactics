@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        3.52,
-        "Chapter Five: Endgames and the race to promotion."
+        "Chapter Five: Endgames and the race to promotion.",
+        3.52
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        5.9,
-        "The Rule of the Square tells you immediately if the enemy king can catch your passed pawn before promotion."
+        "The Rule of the Square tells you immediately if the enemy king can catch your passed pawn before promotion.",
+        5.9
       ]
     ]
   },

@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        3.5,
-        "Chapitre sept : les grandes familles d’ouvertures."
+        "Chapitre sept : les grandes familles d’ouvertures.",
+        3.5
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        8.35,
-        "On distingue trois familles : les débuts ouverts comme l’Espagnole, semi-ouverts comme la Sicilienne et la Française, et fermés comme le Gambit Dame."
+        "On distingue trois familles : les débuts ouverts comme l’Espagnole, semi-ouverts comme la Sicilienne et la Française, et fermés comme le Gambit Dame.",
+        8.35
       ]
     ]
   },

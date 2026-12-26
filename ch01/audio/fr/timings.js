@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        6.12,
-        "Chapitre un du livre Stratégie et Tactique du docteur Nizar Dandash : les échecs à travers les âges."
+        "Chapitre un du livre Stratégie et Tactique du docteur Nizar Dandash : les échecs à travers les âges.",
+        6.12
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        8.08,
-        "Né en Inde puis en Perse, le jeu a brillé dans le monde arabe où Al-Adli rédigea les premières analyses, avant de rejoindre l’Europe par l’Espagne."
+        "Né en Inde puis en Perse, le jeu a brillé dans le monde arabe où Al-Adli rédigea les premières analyses, avant de rejoindre l’Europe par l’Espagne.",
+        8.08
       ]
     ]
   },

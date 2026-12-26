@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        4.1,
-        "Chapter Four: The heart of the book — Strategy and Tactics."
+        "Chapter Four: The heart of the book — Strategy and Tactics.",
+        4.1
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        7.92,
-        "Controlling the four golden central squares — d4, e4, d5, and e5 — gives your pieces maximum reach and mobility."
+        "Controlling the four golden central squares — d4, e4, d5, and e5 — gives your pieces maximum reach and mobility.",
+        7.92
       ]
     ]
   },
@@ -27,8 +27,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        7.92,
-        "Rooks thrive on open files invading the seventh rank. Pins and discovered checks are devastating tactical weapons."
+        "Rooks thrive on open files invading the seventh rank. Pins and discovered checks are devastating tactical weapons.",
+        7.92
       ]
     ]
   },

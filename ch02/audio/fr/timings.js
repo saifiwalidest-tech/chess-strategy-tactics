@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        4.75,
-        "Chapitre deux : les règles principales et la notation algébrique moderne."
+        "Chapitre deux : les règles principales et la notation algébrique moderne.",
+        4.75
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        9.55,
-        "En notation algébrique, x marque une prise, plus un échec et dièse un échec et mat. Cette méthode internationale fut inventée par Philippe Stamma."
+        "En notation algébrique, x marque une prise, plus un échec et dièse un échec et mat. Cette méthode internationale fut inventée par Philippe Stamma.",
+        9.55
       ]
     ]
   },

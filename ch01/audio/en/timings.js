@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        5.73,
-        "Chapter One of Chess Strategy and Tactics by Dr. Nizar Dandash: Chess Through the Ages."
+        "Chapter One of Chess Strategy and Tactics by Dr. Nizar Dandash: Chess Through the Ages.",
+        5.73
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        7.75,
-        "Chess traveled from India to Persia and flourished in the Arab world, where Al-Adli wrote early analytical guides before it spread into Europe."
+        "Chess traveled from India to Persia and flourished in the Arab world, where Al-Adli wrote early analytical guides before it spread into Europe.",
+        7.75
       ]
     ]
   },

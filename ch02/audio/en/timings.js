@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        4.44,
-        "Chapter Two: Core Rules of the Game and modern algebraic notation."
+        "Chapter Two: Core Rules of the Game and modern algebraic notation.",
+        4.44
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        7.68,
-        "In algebraic notation, x marks capture, plus marks check, and hash marks checkmate — a system pioneered by Philip Stamma."
+        "In algebraic notation, x marks capture, plus marks check, and hash marks checkmate — a system pioneered by Philip Stamma.",
+        7.68
       ]
     ]
   },

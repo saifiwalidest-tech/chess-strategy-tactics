@@ -5,8 +5,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        4.2,
-        "Chapter Three: Learning to Play Well and relative piece values."
+        "Chapter Three: Learning to Play Well and relative piece values.",
+        4.2
       ]
     ]
   },
@@ -16,8 +16,8 @@ window.TIMINGS = {
     "cues": [
       [
         0.15,
-        6.52,
-        "A pawn is worth one point, knight and bishop three each, rook five, and queen nine — while the king is priceless."
+        "A pawn is worth one point, knight and bishop three each, rook five, and queen nine — while the king is priceless.",
+        6.52
       ]
     ]
   },
