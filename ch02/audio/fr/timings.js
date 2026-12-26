@@ -1,27 +1,25 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 5.0,
+    "dur": 4.85,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        4.75,
         "Chapitre deux : les règles principales et la notation algébrique moderne."
       ]
-    ],
-    "silent": true
+    ]
   },
   "notation": {
-    "dur": 5.0,
+    "dur": 9.65,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        9.55,
         "En notation algébrique, x marque une prise, plus un échec et dièse un échec et mat. Cette méthode internationale fut inventée par Philippe Stamma."
       ]
-    ],
-    "silent": true
+    ]
   },
   "test": {
     "dur": 1.0,

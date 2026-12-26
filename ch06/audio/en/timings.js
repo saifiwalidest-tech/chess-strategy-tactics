@@ -1,27 +1,25 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 5.0,
+    "dur": 4.1,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        4.0,
         "Chapter Six: The Middlegame and evaluating positions."
       ]
-    ],
-    "silent": true
+    ]
   },
   "plan": {
-    "dur": 5.0,
+    "dur": 6.98,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        6.88,
         "To evaluate any middlegame position, check king safety, material balance, pawn structure, and open files."
       ]
-    ],
-    "silent": true
+    ]
   },
   "test": {
     "dur": 1.0,

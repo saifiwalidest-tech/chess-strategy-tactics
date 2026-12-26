@@ -1,27 +1,25 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 5.0,
+    "dur": 3.8,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        3.52,
         "Chapter Five: Endgames and the race to promotion."
       ]
-    ],
-    "silent": true
+    ]
   },
   "square": {
-    "dur": 5.0,
+    "dur": 6.0,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        5.9,
         "The Rule of the Square tells you immediately if the enemy king can catch your passed pawn before promotion."
       ]
-    ],
-    "silent": true
+    ]
   },
   "test": {
     "dur": 1.0,

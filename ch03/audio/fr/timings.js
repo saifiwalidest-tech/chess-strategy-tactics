@@ -1,27 +1,25 @@
 window.TIMINGS = {
   "intro": {
-    "dur": 5.0,
+    "dur": 5.23,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        5.13,
         "Chapitre trois : comment bien apprendre les échecs et la valeur relative des pièces."
       ]
-    ],
-    "silent": true
+    ]
   },
   "values": {
-    "dur": 5.0,
+    "dur": 6.29,
     "marks": {},
     "cues": [
       [
         0.15,
-        4.7,
+        6.19,
         "Le pion vaut un point, le cavalier et le fou trois points chacun, la tour cinq points et la dame neuf points."
       ]
-    ],
-    "silent": true
+    ]
   },
   "test": {
     "dur": 1.0,
